@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>43 to 56</h1>
+    <img src="/f1.png" height="200px" onmouseover="src='/f2.png'" onmouseout="src='/f1.png'"  alt="">
+  <!--
+  <h1 onmouseover="style='color:red'" >This is main heading</h1>-->
+    <h1 id="usa" onmouseover="this.style.color='red'" >This is main heading</h1>
+    <button onclick="document.getElementById('usa').style.color='black'"> reset color</button>
+   <!--  <h1 onMouseover="alert('fire ay.');">Usama Irshad</h1>-->
+   <a href="index.html" onMouseover="this.style.color='green';">Home Page</a>
+<br>
+<br>
+<br>
+   <input type="email"  onfocus="this.style.backgroundColor='blue';" onblur="this.style.backgroundColor='red';" >
+   <input type="email" onfocus="this.style.backgroundColor='blue';" onblur="this.style.backgroundColor='red';" >
+   <input type="email" onfocus="this.style.backgroundColor='blue';" onblur="this.style.backgroundColor='red';" >
+<br>
+<br>
+   <form onsubmit="checkAdress()">
+    Email:
+    <input type="text" id="email_feild">
+    <input type="submit" value="submit">
+</form>
+   
+<script>
+    function checkAdress()
+{
+    event.preventDefault();
+    console.log(Event)
+    var email=document.getElementById("email_feild").value;
+    if(!email)
+    {
+        alert("Email Adsress is Required")
+    }
+    else
+    {
+        email=document.getElementById("emailfeild").innerHTML=email
+    }
+    
+
+}
+</script>
+<br>
+<div id="emailfeild" style="border: 1px solid black; min-height :50px ;">
+
+
+</div>
+<br>
+<br>
+
+    <form>
+        Zip:
+        <br>
+        <input type="text" id="zip" onblur="fillCity();">
+        <br>
+        <br>
+        City:
+        <input type="text" id="city" >
+        <br>
+    </form>
+<script>
+    function fillCity()
+{
+var cityName ;
+var zipEntered=document.getElementById("zip").value;
+switch(zipEntered)
+{
+    case "38000":
+        cityName = "Faisalabad"
+        break;
+        case "40000":
+        cityName = "Lahore"
+        break;
+        case "50000":
+        cityName = "Karachi"
+        break;
+        default:cityName="";
+}
+document.getElementById("city").innerHTML=cityName;
+}
+</script>
+
+    <p id="para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque iusto tempore earum? Similique perferendis cumque,
+          <a href="jav" onclick="expandMe();" > <em>click me more</em></a>
+    </p>
+
+<script>
+    function expandMe()
+{
+  var expandedparagraph = 'Find Us Online Courses at Shopwebly, the Website to Compare Prices! Find and Compare Us Online Courses Online. Save Now at Shopwebly! Many Products. Search and Discover. Find Easily. Quick Results. Easy Acces. Compare Products.Kindergarten Australia! Find Related Articles on Visymo Search. Privacy Friendly. Results & Answers. The Best Resources. Unlimited Access. Always Facts. Types: Best Results, Explore Now, New Sources, Best in Search. <a href="javascript:void();" onclick="reduceMe();" > <em>click me less</em></a>'
+document.getElementById("para").innerHTML=expandedparagraph;
+}
+
+function reduceMe()
+{
+  var paragraph = ' Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque iusto tempore earum? Similique perferendis cumque,.<a href="javascript:void()";onclick="expandMe();"<em>Click me more.</em></a>'
+
+document.getElementById("para").innerHTML=paragraph;
+}
+
+</script>
+<h2>Demo</h2>
+<div id="result" style="border: 1px solid black;" >
+    <h2 onclick="makebig();" class="title" id="title" >This is an Apple </h2>
+    <h2 onclick="makebig();" class="title" id="title1" >This is an Apple </h2>
+    <img src="/f1.png" alt="fruit" height="300px" class="apple" id="apple" onclick="makeinvisible();">
+
+</div>
+<style>
+    .hidden
+    {
+        display: none;
+        /* visibility: hidden;*/
+    }
+    .title
+    {
+        color: blue;
+    }
+    .big
+    {
+        font-size: 3em;
+    }
+</style>
+<script>
+
+ console.log(document.getElementsByTagName('h2')) 
+ console.log(document.getElementById('h2')) 
+function makebig()
+{
+document.getElementById("title").className += " big"
+}
+function makeinvisible()
+{
+   document.getElementById('apple').className ="hidden"
+}
+</script>
+
+
+</body>
+<script src="/script.js"></script>
+</html>
